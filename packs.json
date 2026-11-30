@@ -9,8 +9,8 @@
 			"puzzleId": "E1001",
 			"puzzleName": "Plane",
 			"puzzleData": {
-				"backgroundColor": "Light Blue",
-				"SkeletonColor": "Red",
+				"backgroundColor": "#ADD8E6",
+				"SkeletonColor": "#DC143C",
 				"puzzleUrl": "https://raw.githubusercontent.com/gramajdev/maui-babylonjs-viewer/main/plane.glb"
 			}
 		},
