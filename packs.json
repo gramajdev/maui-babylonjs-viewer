@@ -1,0 +1,73 @@
+{
+  "packs": [
+	{
+      "packName": "Easy",
+	  "packType": "Free",
+	  "packValidDate": "20271231",
+      "puzzles": [
+		{
+			"puzzleId": "E1004",
+			"puzzleName": "Air Fryer",
+			"puzzleData": {
+				"backgroundColor": "Blue",
+				"SkeletonColor": "Red",
+				"puzzleUrl": "https://raw.githubusercontent.com/gramajdev/maui-babylonjs-viewer/main/airfryer.glb"
+			}
+		},
+		{
+			"puzzleId": "E1005",
+			"puzzleName": "Shark",
+			"puzzleData": {
+				"backgroundColor": "Blue",
+				"SkeletonColor": "Red",
+				"puzzleUrl": "https://raw.githubusercontent.com/gramajdev/maui-babylonjs-viewer/main/shark.glb"
+			}
+		},
+		{
+			"puzzleId": "E1006",
+			"puzzleName": "Pumpkin",
+			"puzzleData": {
+				"backgroundColor": "Blue",
+				"SkeletonColor": "Red",
+				"puzzleUrl": "https://raw.githubusercontent.com/gramajdev/maui-babylonjs-viewer/main/pumpkin.glb"
+			}
+			"Name": "Pumpkin",
+		}
+	  ]
+	},
+    {
+      "packName": "Medium",
+	  "packType": "Free",
+	  "packValidDate": "20271231",
+      "puzzles": [
+		{
+			"puzzleId": "E1004",
+			"puzzleName": "Air Fryer",
+			"puzzleData": {
+				"backgroundColor": "Blue",
+				"SkeletonColor": "Red",
+				"puzzleUrl": "https://raw.githubusercontent.com/gramajdev/maui-babylonjs-viewer/main/airfryer.glb"
+			}
+		},
+		{
+			"puzzleId": "E1005",
+			"puzzleName": "Shark",
+			"puzzleData": {
+				"backgroundColor": "Blue",
+				"SkeletonColor": "Red",
+				"puzzleUrl": "https://raw.githubusercontent.com/gramajdev/maui-babylonjs-viewer/main/shark.glb"
+			}
+		},
+		{
+			"puzzleId": "E1006",
+			"puzzleName": "Pumpkin",
+			"puzzleData": {
+				"backgroundColor": "Blue",
+				"SkeletonColor": "Red",
+				"puzzleUrl": "https://raw.githubusercontent.com/gramajdev/maui-babylonjs-viewer/main/pumpkin.glb"
+			}
+		}
+	  ]
+	}
+  ]
+}
