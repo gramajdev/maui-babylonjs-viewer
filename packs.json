@@ -6,30 +6,30 @@
 	  "packValidDate": "20271231",
       "puzzles": [
 		{
-			"puzzleId": "E1004",
-			"puzzleName": "Air Fryer",
+			"puzzleId": "E1001",
+			"puzzleName": "Plane",
 			"puzzleData": {
-				"backgroundColor": "Blue",
+				"backgroundColor": "Light Blue",
 				"SkeletonColor": "Red",
-				"puzzleUrl": "https://raw.githubusercontent.com/gramajdev/maui-babylonjs-viewer/main/airfryer.glb"
+				"puzzleUrl": "https://raw.githubusercontent.com/gramajdev/maui-babylonjs-viewer/main/plane.glb"
 			}
 		},
 		{
-			"puzzleId": "E1005",
-			"puzzleName": "Shark",
+			"puzzleId": "E1002",
+			"puzzleName": "Car",
 			"puzzleData": {
-				"backgroundColor": "Blue",
+				"backgroundColor": "Light Blue",
 				"SkeletonColor": "Red",
-				"puzzleUrl": "https://raw.githubusercontent.com/gramajdev/maui-babylonjs-viewer/main/shark.glb"
+				"puzzleUrl": "https://raw.githubusercontent.com/gramajdev/maui-babylonjs-viewer/main/car.glb"
 			}
 		},
 		{
-			"puzzleId": "E1006",
-			"puzzleName": "Pumpkin",
+			"puzzleId": "E1003",
+			"puzzleName": "UFO",
 			"puzzleData": {
-				"backgroundColor": "Blue",
+				"backgroundColor": "Light Blue",
 				"SkeletonColor": "Red",
-				"puzzleUrl": "https://raw.githubusercontent.com/gramajdev/maui-babylonjs-viewer/main/pumpkin.glb"
+				"puzzleUrl": "https://raw.githubusercontent.com/gramajdev/maui-babylonjs-viewer/main/ufo.glb"
 			}
 			"Name": "Pumpkin",
 		}
@@ -44,7 +44,7 @@
 			"puzzleId": "E1004",
 			"puzzleName": "Air Fryer",
 			"puzzleData": {
-				"backgroundColor": "Blue",
+				"backgroundColor": "Light Blue",
 				"SkeletonColor": "Red",
 				"puzzleUrl": "https://raw.githubusercontent.com/gramajdev/maui-babylonjs-viewer/main/airfryer.glb"
 			}
@@ -53,7 +53,7 @@
 			"puzzleId": "E1005",
 			"puzzleName": "Shark",
 			"puzzleData": {
-				"backgroundColor": "Blue",
+				"backgroundColor": "Light Blue",
 				"SkeletonColor": "Red",
 				"puzzleUrl": "https://raw.githubusercontent.com/gramajdev/maui-babylonjs-viewer/main/shark.glb"
 			}
@@ -62,7 +62,7 @@
 			"puzzleId": "E1006",
 			"puzzleName": "Pumpkin",
 			"puzzleData": {
-				"backgroundColor": "Blue",
+				"backgroundColor": "Light Blue",
 				"SkeletonColor": "Red",
 				"puzzleUrl": "https://raw.githubusercontent.com/gramajdev/maui-babylonjs-viewer/main/pumpkin.glb"
 			}
