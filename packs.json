@@ -1,72 +1,78 @@
 {
   "packs": [
-	{
+    {
       "packName": "Easy",
-	  "packType": "Free",
-	  "packValidDate": "20271231",
+      "packType": "Free",
+      "packValidDate": "20271231",
       "puzzles": [
-		{
-			"puzzleId": "E1001",
-			"puzzleName": "Plane",
-			"puzzleData": {
-				"backgroundColor": "#ADD8E6",
-				"SkeletonColor": "#DC143C",
-				"puzzleUrl": "https://raw.githubusercontent.com/gramajdev/maui-babylonjs-viewer/main/plane.glb"
-			}
-		},
-		{
-			"puzzleId": "E1002",
-			"puzzleName": "Car",
-			"puzzleData": {
-				"backgroundColor": "Light Blue",
-				"SkeletonColor": "Red",
-				"puzzleUrl": "https://raw.githubusercontent.com/gramajdev/maui-babylonjs-viewer/main/car.glb"
-			}
-		},
-		{
-			"puzzleId": "E1003",
-			"puzzleName": "UFO",
-			"puzzleData": {
-				"backgroundColor": "Light Blue",
-				"SkeletonColor": "Red",
-				"puzzleUrl": "https://raw.githubusercontent.com/gramajdev/maui-babylonjs-viewer/main/ufo.glb"
-			}
-		}
-	  ]
-	},
+        {
+          "puzzleId": "E1001",
+          "puzzleName": "Plane",
+          "puzzleData": {
+            "backgroundColor": "#ADD8E6",
+            "skeletonColor": "#DC143C",
+            "puzzleUrl": "https://raw.githubusercontent.com/gramajdev/maui-babylonjs-viewer/main/easy/plane.glb",
+            "puzzleThumbnail": "https://raw.githubusercontent.com/gramajdev/maui-babylonjs-viewer/main/easy/plane.jpg"
+          }
+        },
+        {
+          "puzzleId": "E1002",
+          "puzzleName": "Car",
+          "puzzleData": {
+            "backgroundColor": "Light Blue",
+            "skeletonColor": "Red",
+            "puzzleUrl": "https://raw.githubusercontent.com/gramajdev/maui-babylonjs-viewer/main/easy/car.glb",
+            "puzzleThumbnail": "https://raw.githubusercontent.com/gramajdev/maui-babylonjs-viewer/main/easy/car.jpg"
+          }
+        },
+        {
+          "puzzleId": "E1003",
+          "puzzleName": "UFO",
+          "puzzleData": {
+            "backgroundColor": "Light Blue",
+            "skeletonColor": "Red",
+            "puzzleUrl": "https://raw.githubusercontent.com/gramajdev/maui-babylonjs-viewer/main/easy/ufo.glb",
+            "puzzleThumbnail": "https://raw.githubusercontent.com/gramajdev/maui-babylonjs-viewer/main/easy/ufo.jpg"
+          }
+        }
+      ]
+    },
     {
       "packName": "Medium",
-	  "packType": "Free",
-	  "packValidDate": "20271231",
+      "packType": "Free",
+      "packValidDate": "20261031",
       "puzzles": [
-		{
-			"puzzleId": "E1004",
-			"puzzleName": "Air Fryer",
-			"puzzleData": {
-				"backgroundColor": "Light Blue",
-				"SkeletonColor": "Red",
-				"puzzleUrl": "https://raw.githubusercontent.com/gramajdev/maui-babylonjs-viewer/main/airfryer.glb"
-			}
-		},
-		{
-			"puzzleId": "E1005",
-			"puzzleName": "Shark",
-			"puzzleData": {
-				"backgroundColor": "Light Blue",
-				"SkeletonColor": "Red",
-				"puzzleUrl": "https://raw.githubusercontent.com/gramajdev/maui-babylonjs-viewer/main/shark.glb"
-			}
-		},
-		{
-			"puzzleId": "E1006",
-			"puzzleName": "Pumpkin",
-			"puzzleData": {
-				"backgroundColor": "Light Blue",
-				"SkeletonColor": "Red",
-				"puzzleUrl": "https://raw.githubusercontent.com/gramajdev/maui-babylonjs-viewer/main/pumpkin.glb"
-			}
-		}
-	  ]
-	}
+        {
+          "puzzleId": "E1004",
+          "puzzleName": "Air Fryer",
+          "puzzleData": {
+            "backgroundColor": "Light Blue",
+            "skeletonColor": "Red",
+            "puzzleUrl": "https://raw.githubusercontent.com/gramajdev/maui-babylonjs-viewer/main/medium/airfryer.glb",
+            "puzzleThumbnail": "https://raw.githubusercontent.com/gramajdev/maui-babylonjs-viewer/main/medium/airfryer.jpg"
+          }
+        },
+        {
+          "puzzleId": "E1005",
+          "puzzleName": "Shark",
+          "puzzleData": {
+            "backgroundColor": "Light Blue",
+            "skeletonColor": "Red",
+            "puzzleUrl": "https://raw.githubusercontent.com/gramajdev/maui-babylonjs-viewer/main/medium/shark.glb",
+            "puzzleThumbnail": "https://raw.githubusercontent.com/gramajdev/maui-babylonjs-viewer/main/medium/shark.jpg"
+          }
+        },
+        {
+          "puzzleId": "E1006",
+          "puzzleName": "Pumpkin",
+          "puzzleData": {
+            "backgroundColor": "Light Blue",
+            "skeletonColor": "Red",
+            "puzzleUrl": "https://raw.githubusercontent.com/gramajdev/maui-babylonjs-viewer/main/medium/pumpkin.glb",
+            "puzzleThumbnail": "https://raw.githubusercontent.com/gramajdev/maui-babylonjs-viewer/main/medium/pumpkin.jpg"
+          }
+        }
+      ]
+    }
   ]
 }
