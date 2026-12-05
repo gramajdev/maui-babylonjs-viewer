@@ -12,7 +12,7 @@
             "backgroundColor": "#ADD8E6",
             "skeletonColor": "#DC143C",
             "puzzleUrl": "https://raw.githubusercontent.com/gramajdev/maui-babylonjs-viewer/main/easy/plane.glb",
-            "puzzleThumbnail": "https://raw.githubusercontent.com/gramajdev/maui-babylonjs-viewer/main/easy/plane.jpg"
+            "puzzleThumbnail": "https://raw.githubusercontent.com/gramajdev/maui-babylonjs-viewer/main/easy/plane.png"
           }
         },
         {
@@ -22,7 +22,7 @@
             "backgroundColor": "Light Blue",
             "skeletonColor": "Red",
             "puzzleUrl": "https://raw.githubusercontent.com/gramajdev/maui-babylonjs-viewer/main/easy/car.glb",
-            "puzzleThumbnail": "https://raw.githubusercontent.com/gramajdev/maui-babylonjs-viewer/main/easy/car.jpg"
+            "puzzleThumbnail": "https://raw.githubusercontent.com/gramajdev/maui-babylonjs-viewer/main/easy/car.png"
           }
         },
         {
@@ -32,7 +32,7 @@
             "backgroundColor": "Light Blue",
             "skeletonColor": "Red",
             "puzzleUrl": "https://raw.githubusercontent.com/gramajdev/maui-babylonjs-viewer/main/easy/ufo.glb",
-            "puzzleThumbnail": "https://raw.githubusercontent.com/gramajdev/maui-babylonjs-viewer/main/easy/ufo.jpg"
+            "puzzleThumbnail": "https://raw.githubusercontent.com/gramajdev/maui-babylonjs-viewer/main/easy/ufo.png"
           }
         }
       ]
@@ -49,7 +49,7 @@
             "backgroundColor": "Light Blue",
             "skeletonColor": "Red",
             "puzzleUrl": "https://raw.githubusercontent.com/gramajdev/maui-babylonjs-viewer/main/medium/airfryer.glb",
-            "puzzleThumbnail": "https://raw.githubusercontent.com/gramajdev/maui-babylonjs-viewer/main/medium/airfryer.jpg"
+            "puzzleThumbnail": "https://raw.githubusercontent.com/gramajdev/maui-babylonjs-viewer/main/medium/airfryer.png"
           }
         },
         {
@@ -59,7 +59,7 @@
             "backgroundColor": "Light Blue",
             "skeletonColor": "Red",
             "puzzleUrl": "https://raw.githubusercontent.com/gramajdev/maui-babylonjs-viewer/main/medium/shark.glb",
-            "puzzleThumbnail": "https://raw.githubusercontent.com/gramajdev/maui-babylonjs-viewer/main/medium/shark.jpg"
+            "puzzleThumbnail": "https://raw.githubusercontent.com/gramajdev/maui-babylonjs-viewer/main/medium/shark.png"
           }
         },
         {
@@ -69,7 +69,7 @@
             "backgroundColor": "Light Blue",
             "skeletonColor": "Red",
             "puzzleUrl": "https://raw.githubusercontent.com/gramajdev/maui-babylonjs-viewer/main/medium/pumpkin.glb",
-            "puzzleThumbnail": "https://raw.githubusercontent.com/gramajdev/maui-babylonjs-viewer/main/medium/pumpkin.jpg"
+            "puzzleThumbnail": "https://raw.githubusercontent.com/gramajdev/maui-babylonjs-viewer/main/medium/pumpkin.png"
           }
         }
       ]
